@@ -17,22 +17,20 @@ body{
 }
 
 .game {
-  height: 60vh;
-  width: 60vh;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
+  width: min(90vw, 60vh);
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
   gap: 1.5vmin;
+  aspect-ratio: 1/1;
 }
 
 .box {
-  height: 18vmin;
-  width: 18vmin;
+  width: 100%;
+  aspect-ratio: 1 / 1;
   border-radius: 1rem;
   border: none;
-  box-shadow: 0 0 1rem rgba (0, 0, 0, 0.3);
-  font-size: 8vmin;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+  font-size: clamp(2rem, 8vmin, 4rem);
   color: #b0413e;
   background-color: #ffffc7;
 }
